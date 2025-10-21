@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Goodreads</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <div class="top-banner">
+        <i class="fa-solid fa-spider"></i>
+        <span><strong>Horrer For newbies</strong></span>
+        <span>A guide to spooky reading based on other geners</span>
+    </div>
+    <div></div>
+    <nav class="navbar navbar-expand-lg bg-primary" >
+        <div class="container-fluid  justify-content-center">
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+                <a class="navbar-brand" href="#">GoodReads</a>
+                <ul class="navbar-nav  mb-2 mb-lg-0 me-5">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Link</a>
+                    </li>
+                    <li class="nav-item dropdown mega-dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Browse
+                        </a>
+                        <div class="dropdown-menu mega-menu p-4">
+                            <div class="row">
+                                <div class="col-md-3 border-end">
+                                    <ul class="list-unstyled">
+                                        <li><a href="#" class="dropdown-item">Recommendations</a></li>
+                                        <li><a href="#" class="dropdown-item">Choice Awards</a></li>
+                                        <li><a href="#" class="dropdown-item">Giveaways</a></li>
+                                        <li><a href="#" class="dropdown-item">New Releases</a></li>
+                                        <li><a href="#" class="dropdown-item">Lists</a></li>
+                                        <li><a href="#" class="dropdown-item">Explore</a></li>
+                                        <li><a href="#" class="dropdown-item">News & Interviews</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-9">
+                                    <h6 class="dropdown-header">GENRES</h6>
+                                    <div class="row">
+                                        <div class="col-md-4">
+                                            <ul class="list-unstyled">
+                                                <li><a href="#" class="dropdown-item">Art</a></li>
+                                                <li><a href="#" class="dropdown-item">Biography</a></li>
+                                                <li><a href="#" class="dropdown-item">Business</a></li>
+                                                <li><a href="#" class="dropdown-item">Children's</a></li>
+                                                <li><a href="#" class="dropdown-item">Christian</a></li>
+                                                <li><a href="#" class="dropdown-item">Classics</a></li>
+                                                <li><a href="#" class="dropdown-item">Comics</a></li>
+                                                <li><a href="#" class="dropdown-item">Cookbooks</a></li>
+                                                <li><a href="#" class="dropdown-item">Ebooks</a></li>
+                                                <li><a href="#" class="dropdown-item">Fantasy</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <ul class="list-unstyled">
+                                                <li><a href="#" class="dropdown-item">Fiction</a></li>
+                                                <li><a href="#" class="dropdown-item">Graphic Novels</a></li>
+                                                <li><a href="#" class="dropdown-item">Historical Fiction</a></li>
+                                                <li><a href="#" class="dropdown-item">History</a></li>
+                                                <li><a href="#" class="dropdown-item">Horror</a></li>
+                                                <li><a href="#" class="dropdown-item">Memoir</a></li>
+                                                <li><a href="#" class="dropdown-item">Music</a></li>
+                                                <li><a href="#" class="dropdown-item">Mystery</a></li>
+                                                <li><a href="#" class="dropdown-item">Nonfiction</a></li>
+                                                <li><a href="#" class="dropdown-item">Poetry</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <ul class="list-unstyled">
+                                                <li><a href="#" class="dropdown-item">Psychology</a></li>
+                                                <li><a href="#" class="dropdown-item">Romance</a></li>
+                                                <li><a href="#" class="dropdown-item">Science</a></li>
+                                                <li><a href="#" class="dropdown-item">Science Fiction</a></li>
+                                                <li><a href="#" class="dropdown-item">Self Help</a></li>
+                                                <li><a href="#" class="dropdown-item">Sports</a></li>
+                                                <li><a href="#" class="dropdown-item">Thriller</a></li>
+                                                <li><a href="#" class="dropdown-item">Travel</a></li>
+                                                <li><a href="#" class="dropdown-item">Young Adult</a></li>
+                                                <li><a href="#" class="dropdown-item">More Genres</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown FirstDropDown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Community
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item SecondDrop" href="#">Groups </a></li>
+                            <li><a class="dropdown-item SecondDrop" href="#">Qoutes</a></li>
+                            <li><a class="dropdown-item SecondDrop" href="#">Ask the auther</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class=" search-large form-control me-2" type="search" placeholder="Search"
+                        aria-label="Search" />
+                    <button class="btn btn-outline-success border-0 text-dark " type="submit">Sign in</button>
+                    <button class="btn btn-outline-success border-0 text-dark " type="submit">Join</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8">
+                <h1>Popular quotes</h1>
+                <div class="search-section">
+                    <input type="text" class="form-control" placeholder="Find quotes by keyword, author">
+                    <button class="btn-search">Search</button>
+                </div>
+
+                <div class="text-end mb-3">
+                    <a href="#" class="my-quotes-link">My Quotes</a> | <a href="#" class="my-quotes-link">Add A
+                        Quote</a>
+                </div>
+                <div class="tabs">
+                    <a href="#" class="active">Popular</a>
+                    <a href="#">Friends</a>
+                    <a href="#">Authors</a>
+                </div>
+
+                <p class="quote-description">Most liked quotes among Goodreads members. (?)</p>
+
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/11.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"When the sun sets the stories begin."</div>
+                        <div class="quote-author">― Y. Harrington</div>
+                        <div class="tags">
+                            tags: <a href="#">stories</a>, <a href="#">night</a>
+                        </div>
+                        <div class="likes">185,412 likes</div>
+                    </div>
+                </div>
+
+
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"Silence teaches what words can't."</div>
+                        <div class="quote-author">― M. Lennox</div>
+                        <div class="tags">
+                            tags: <a href="#">silence</a>, <a href="#">wisdom</a>
+                        </div>
+                        <div class="likes">176,900 likes</div>
+                    </div>
+                </div>
+
+
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/33.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"A small act of courage rewires fate."</div>
+                        <div class="quote-author">― D. Carver</div>
+                        <div class="tags">
+                            tags: <a href="#">courage</a>, <a href="#">action</a>
+                        </div>
+                        <div class="likes">168,342 likes</div>
+                    </div>
+                </div>
+
+
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/44.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"Collect moments, not things."</div>
+                        <div class="quote-author">― P. Navarro</div>
+                        <div class="tags">
+                            tags: <a href="#">life</a>, <a href="#">travel</a>
+                        </div>
+                        <div class="likes">160,221 likes</div>
+                    </div>
+                </div>
+
+
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"The map in your mind is the real journey."</div>
+                        <div class="quote-author">― K. Brooks</div>
+                        <div class="tags">
+                            tags: <a href="#">mind</a>, <a href="#">journey</a>
+                        </div>
+                        <div class="likes">155,980 likes</div>
+                    </div>
+                </div>
+
+
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/46.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"Forgiveness is a quiet revolution."</div>
+                        <div class="quote-author">― R. Easton</div>
+                        <div class="tags">
+                            tags: <a href="#">forgiveness</a>, <a href="#">peace</a>
+                        </div>
+                        <div class="likes">150,101 likes</div>
+                    </div>
+                </div>
+
+
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/47.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"A question asked is a door opened."</div>
+                        <div class="quote-author">― S. Mallory</div>
+                        <div class="tags">
+                            tags: <a href="#">questions</a>, <a href="#">curiosity</a>
+                        </div>
+                        <div class="likes">146,712 likes</div>
+                    </div>
+                </div>
+
+
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/48.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"Light doesn't hurry but it arrives."</div>
+                        <div class="quote-author">― T. Garrison</div>
+                        <div class="tags">
+                            tags: <a href="#">time</a>, <a href="#">patience</a>
+                        </div>
+                        <div class="likes">142,305 likes</div>
+                    </div>
+                </div>
+
+
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/49.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"Stories remember what we forget."</div>
+                        <div class="quote-author">― B. Ortega</div>
+                        <div class="tags">
+                            tags: <a href="#">stories</a>, <a href="#">memory</a>
+                        </div>
+                        <div class="likes">138,907 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/50.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"When fear speaks, listen — then answer with courage."</div>
+                        <div class="quote-author">― L. Mercer</div>
+                        <div class="tags">
+                            tags: <a href="#">fear</a>, <a href="#">courage</a>
+                        </div>
+                        <div class="likes">135,210 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/51.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"A kind word repairs more than steel."</div>
+                        <div class="quote-author">― H. Dalton</div>
+                        <div class="tags">
+                            tags: <a href="#">kindness</a>, <a href="#">words</a>
+                        </div>
+                        <div class="likes">132,004 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/52.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"Even a closed book has a spine of courage."</div>
+                        <div class="quote-author">― N. Carlisle</div>
+                        <div class="tags">
+                            tags: <a href="#">books</a>, <a href="#">courage</a>
+                        </div>
+                        <div class="likes">129,660 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/53.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"The simple answer can be the hardest to accept."</div>
+                        <div class="quote-author">― O. Whitman</div>
+                        <div class="tags">
+                            tags: <a href="#">truth</a>, <a href="#">simplicity</a>
+                        </div>
+                        <div class="likes">127,421 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"The river never asks permission to move."</div>
+                        <div class="quote-author">― V. Hargrove</div>
+                        <div class="tags">
+                            tags: <a href="#">nature</a>, <a href="#">flow</a>
+                        </div>
+                        <div class="likes">124,980 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/55.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"Plans change; intent remains."</div>
+                        <div class="quote-author">― Q. Ramos</div>
+                        <div class="tags">
+                            tags: <a href="#">plans</a>, <a href="#">focus</a>
+                        </div>
+                        <div class="likes">122,740 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/56.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"Gratitude colors the ordinary gold."</div>
+                        <div class="quote-author">― F. Alden</div>
+                        <div class="tags">
+                            tags: <a href="#">gratitude</a>, <a href="#">life</a>
+                        </div>
+                        <div class="likes">120,512 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/57.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"A quiet mind finds what a noisy heart loses."</div>
+                        <div class="quote-author">― J. Sutherland</div>
+                        <div class="tags">
+                            tags: <a href="#">mindfulness</a>, <a href="#">peace</a>
+                        </div>
+                        <div class="likes">118,200 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/58.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"Creativity is permission to play with problems."</div>
+                        <div class="quote-author">― R. Winthrop</div>
+                        <div class="tags">
+                            tags: <a href="#">creativity</a>, <a href="#">ideas</a>
+                        </div>
+                        <div class="likes">116,003 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/59.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"Courage is a small voice that whispers 'try'."</div>
+                        <div class="quote-author">― D. Haines</div>
+                        <div class="tags">
+                            tags: <a href="#">courage</a>, <a href="#">motivation</a>
+                        </div>
+                        <div class="likes">113,770 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/60.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"A small kindness echoes for years."</div>
+                        <div class="quote-author">― E. Morales</div>
+                        <div class="tags">
+                            tags: <a href="#">kindness</a>, <a href="#">impact</a>
+                        </div>
+                        <div class="likes">111,540 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/61.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"Life rewards the curious more than the certain."</div>
+                        <div class="quote-author">― P. Kendrick</div>
+                        <div class="tags">
+                            tags: <a href="#">curiosity</a>, <a href="#">life</a>
+                        </div>
+                        <div class="likes">109,332 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/62.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"Find the music under the everyday noise."</div>
+                        <div class="quote-author">― R. Travers</div>
+                        <div class="tags">
+                            tags: <a href="#">music</a>, <a href="#">everyday</a>
+                        </div>
+                        <div class="likes">107,120 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/63.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"The bravest steps are the ones taken alone."</div>
+                        <div class="quote-author">― N. Porter</div>
+                        <div class="tags">
+                            tags: <a href="#">bravery</a>, <a href="#">solo</a>
+                        </div>
+                        <div class="likes">105,002 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/64.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"Dreams are drafts of possible tomorrows."</div>
+                        <div class="quote-author">― C. Whitfield</div>
+                        <div class="tags">
+                            tags: <a href="#">dreams</a>, <a href="#">future</a>
+                        </div>
+                        <div class="likes">103,840 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"Make your mistakes teachable, not repeatable."</div>
+                        <div class="quote-author">― G. Santos</div>
+                        <div class="tags">
+                            tags: <a href="#">mistakes</a>, <a href="#">learning</a>
+                        </div>
+                        <div class="likes">101,622 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/66.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"The quietest rooms often hold the loudest thoughts."</div>
+                        <div class="quote-author">― V. Lowry</div>
+                        <div class="tags">
+                            tags: <a href="#">thoughts</a>, <a href="#">quiet</a>
+                        </div>
+                        <div class="likes">99,480 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"Humor is truth wrapped in a smile."</div>
+                        <div class="quote-author">― J. Alvarez</div>
+                        <div class="tags">
+                            tags: <a href="#">humor</a>, <a href="#">truth</a>
+                        </div>
+                        <div class="likes">97,202 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/68.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"Kindness is a currency that never devalues."</div>
+                        <div class="quote-author">― R. Quinn</div>
+                        <div class="tags">
+                            tags: <a href="#">kindness</a>, <a href="#">values</a>
+                        </div>
+                        <div class="likes">95,011 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/69.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"Start where you stand, not where you hope to be."</div>
+                        <div class="quote-author">― F. Mercer</div>
+                        <div class="tags">
+                            tags: <a href="#">start</a>, <a href="#">action</a>
+                        </div>
+                        <div class="likes">92,840 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/70.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"When the road narrows, choose the story you want to tell."</div>
+                        <div class="quote-author">― B. Crane</div>
+                        <div class="tags">
+                            tags: <a href="#">choices</a>, <a href="#">story</a>
+                        </div>
+                        <div class="likes">90,642 likes</div>
+                    </div>
+                </div>
+
+                >
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/71.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"The stubborn heart learns to bend without breaking."</div>
+                        <div class="quote-author">― K. Donovan</div>
+                        <div class="tags">
+                            tags: <a href="#">heart</a>, <a href="#">resilience</a>
+                        </div>
+                        <div class="likes">88,501 likes</div>
+                    </div>
+                </div>
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/72.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"The first step is polite; the next must be brave."</div>
+                        <div class="quote-author">― S. Beckett</div>
+                        <div class="tags">
+                            tags: <a href="#">steps</a>, <a href="#">bravery</a>
+                        </div>
+                        <div class="likes">86,320 likes</div>
+                    </div>
+                </div>
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/73.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"A humble question often becomes a bold answer."</div>
+                        <div class="quote-author">― R. Gellman</div>
+                        <div class="tags">
+                            tags: <a href="#">questions</a>, <a href="#">answers</a>
+                        </div>
+                        <div class="likes">84,105 likes</div>
+                    </div>
+                </div>
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/74.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"Hold the courage quietly; it grows."</div>
+                        <div class="quote-author">― M. Everett</div>
+                        <div class="tags">
+                            tags: <a href="#">courage</a>, <a href="#">growth</a>
+                        </div>
+                        <div class="likes">82,004 likes</div>
+                    </div>
+                </div>
+                <div class="quote-card">
+                    <button class="btn-like">Like</button>
+                    <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Author" class="profile-img">
+                    <div>
+                        <div class="quote-text">"The careful listener hears tomorrow's idea today."</div>
+                        <div class="quote-author">― L. Houghton</div>
+                        <div class="tags">
+                            tags: <a href="#">listening</a>, <a href="#">ideas</a>
+                        </div>
+                        <div class="likes">79,880 likes</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="sidebar">
+                    <h3>BROWSE BY TAG</h3>
+                    <div class="search-tag">
+                        <input type="text" placeholder="Search for a tag">
+                        <button>Search</button>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-6">
+                            <div class="tag-list">
+                                <a href="#">Love Quotes <span class="tag-count">101k</span></a>
+                                <a href="#">Life Quotes <span class="tag-count">79k</span></a>
+                                <a href="#">Inspirational Quotes <span class="tag-count">75.5k</span></a>
+                                <a href="#">Humor Quotes <span class="tag-count">44.5k</span></a>
+                                <a href="#">Philosophy Quotes <span class="tag-count">31k</span></a>
+                                <a href="#">Inspirational Quotes Quotes <span class="tag-count">29k</span></a>
+                                <a href="#">God Quotes <span class="tag-count">27k</span></a>
+                                <a href="#">Truth Quotes <span class="tag-count">24.5k</span></a>
+                                <a href="#">Wisdom Quotes <span class="tag-count">24.5k</span></a>
+                                <a href="#">Romance Quotes <span class="tag-count">24.5k</span></a>
+                                <a href="#">Poetry Quotes <span class="tag-count">23k</span></a>
+                                <a href="#">Life Lessons Quotes <span class="tag-count">22.5k</span></a>
+                                <a href="#">Quotes Quotes <span class="tag-count">21k</span></a>
+                                <a href="#">Death Quotes <span class="tag-count">20.5k</span></a>
+                                <a href="#">Happiness Quotes <span class="tag-count">19k</span></a>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="tag-list">
+                                <a href="#">Hope Quotes <span class="tag-count">18.5k</span></a>
+                                <a href="#">Faith Quotes <span class="tag-count">18.5k</span></a>
+                                <a href="#">Travel Quotes <span class="tag-count">18k</span></a>
+                                <a href="#">Inspiration Quotes <span class="tag-count">17k</span></a>
+                                <a href="#">Spirituality Quotes <span class="tag-count">15.5k</span></a>
+                                <a href="#">Relationships Quotes <span class="tag-count">15.5k</span></a>
+                                <a href="#">Religion Quotes <span class="tag-count">15.5k</span></a>
+                                <a href="#">Motivational Quotes <span class="tag-count">15.5k</span></a>
+                                <a href="#">Life Quotes Quotes <span class="tag-count">15k</span></a>
+                                <a href="#">Love Quotes Quotes <span class="tag-count">15k</span></a>
+                                <a href="#">Writing Quotes <span class="tag-count">15k</span></a>
+                                <a href="#">Success Quotes <span class="tag-count">14k</span></a>
+                                <a href="#">Motivation Quotes <span class="tag-count">13k</span></a>
+                                <a href="#">Time Quotes <span class="tag-count">13k</span></a>
+                                <a href="#">Motivational Quotes Quotes <span class="tag-count">12k</span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer mt-5 py-5 bg-light">
+        <div class="container d-flex flex-wrap justify-content-between align-items-start">
+            <div>
+                <h6 class="fw-bold">COMPANY</h6>
+                <ul class="list-unstyled small">
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Terms</a></li>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Interest Based Ads</a></li>
+                    <li><a href="#">Ad Preferences</a></li>
+                    <li><a href="#">Help</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h6 class="fw-bold">WORK WITH US</h6>
+                <ul class="list-unstyled small">
+                    <li><a href="#">Authors</a></li>
+                    <li><a href="#">Advertise</a></li>
+                    <li><a href="#">Authors & ads blog</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h6 class="fw-bold">CONNECT</h6>
+                <div class="d-flex gap-3">
+                    <i class="bi bi-facebook fs-4 text-secondary"></i>
+                    <i class="bi bi-twitter fs-4 text-secondary"></i>
+                    <i class="bi bi-instagram fs-4 text-secondary"></i>
+                    <i class="bi bi-linkedin fs-4 text-secondary"></i>
+                </div>
+            </div>
+
+            <div class="text-end">
+                <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120"
+                    class="mb-2" alt="App Store Badge">
+
+                <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                    width="120" alt="Google Play Badge">
+
+                <p class="small text-muted mt-2 mb-0">
+                    © 2025 Goodreads, Inc.<br>Mobile version
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="./Js/bootstrap.bundle.min.js"></script>
+</body>
+<script src="./Js/Java.js"></script>
+
+</html>

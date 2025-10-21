@@ -1,0 +1,290 @@
+.top-banner {
+    background-color: #6b7f6a;
+    color: #f5f5dc;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 14px;
+}
+
+.top-banner a {
+    color: #f5f5dc;
+    text-decoration: none;
+}
+
+.navbar {
+    background-color: beige !important;
+}
+
+.search-large {
+    width: 600px !important;
+    max-width: 90vw;
+}
+
+.d-flex .btn:hover {
+    background-color: black;
+    color: wheat !important;
+}
+
+.navbar-collapse .navbar-nav .dropdown-menu .SecondDrop:hover {
+    text-decoration: dashed !important;
+}
+
+
+.mega-menu {
+    width: 700px;
+    max-width: 90vw;
+}
+
+.mega-menu .dropdown-header {
+    font-weight: bold;
+    font-size: 14px;
+    color: #333;
+    padding-bottom: 10px;
+}
+
+.mega-menu .dropdown-item {
+    padding: 8px 15px;
+    font-size: 14px;
+    color: #333;
+}
+
+.mega-menu .dropdown-item:hover {
+    background-color: #f4f1ea;
+    color: #00635d;
+}
+
+.mega-menu .border-end {
+    border-right: 1px solid #ddd !important;
+}
+.quote-description {
+    font-size: 14px;
+    color: #767676;
+}
+
+.container {
+    max-width: 1200px;
+    margin-top: 30px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.search-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-section input {
+    flex: 1;
+    max-width: 600px;
+    padding: 10px;
+    border: 1px solid #d8d8d8;
+    border-radius: 3px;
+}
+
+.btn-search {
+    background-color: #f4f1ea;
+    border: 1px solid #d8d8d8;
+    padding: 10px 30px;
+    border-radius: 3px;
+    color: #333;
+}
+
+.btn-search:hover {
+    background-color: #e8e5d9;
+}
+
+.tabs {
+    border-bottom: 1px solid #d8d8d8;
+    margin-bottom: 20px;
+}
+
+.tabs a {
+    display: inline-block;
+    padding: 10px 20px;
+    color: #333;
+    text-decoration: none;
+    margin-right: 5px;
+}
+
+.tabs a.active {
+    border-bottom: 3px solid #00635d;
+    font-weight: bold;
+}
+
+.quote-card {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border: 1px solid #d8d8d8;
+    border-radius: 3px;
+    position: relative;
+}
+
+.quote-card .profile-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    float: left;
+    margin-right: 20px;
+    object-fit: cover;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    transform-origin: center center;
+    cursor: pointer;
+}
+
+.quote-card .profile-img:hover {
+    transform: rotate(10deg) scale(1.06);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.quote-text {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.quote-author {
+    font-size: 14px;
+    color: #767676;
+    margin-bottom: 15px;
+}
+
+.tags {
+    font-size: 12px;
+    color: #00635d;
+}
+
+.tags a {
+    color: #00635d;
+    text-decoration: none;
+    margin-right: 5px;
+}
+
+.tags a:hover {
+    text-decoration: underline;
+}
+
+.likes {
+    color: #767676;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.btn-like {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: #f4f1ea;
+    border: 1px solid #d8d8d8;
+    padding: 5px 15px;
+    border-radius: 3px;
+    font-size: 13px;
+    color: #333;
+}
+
+.sidebar {
+    margin-top: 40px;
+}
+
+.sidebar h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.sidebar .search-tag {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.sidebar .search-tag input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #d8d8d8;
+    border-radius: 3px;
+    font-size: 13px;
+}
+
+.sidebar .search-tag button {
+    background-color: #f4f1ea;
+    border: 1px solid #d8d8d8;
+    padding: 8px 20px;
+    border-radius: 3px;
+    font-size: 13px;
+}
+
+.tag-list {
+    font-size: 13px;
+}
+
+.tag-list a {
+    color: #00635d;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.tag-list a:hover {
+    text-decoration: underline;
+}
+
+.tag-count {
+    color: #767676;
+    font-size: 12px;
+}
+
+.my-quotes-link {
+    color: #00635d;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.my-quotes-link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .quote-card .profile-img {
+        float: none;
+        display: block;
+        margin: 0 auto 15px auto;
+    }
+
+    .btn-like {
+        position: static;
+        display: inline-block;
+        margin-top: 10px;
+    }
+}
+
+.quote {
+    border: none;
+    padding: 10px 0;
+}
+
+.quote p {
+    margin-bottom: 4px;
+}
+
+hr {
+    color: #ccc;
+    opacity: 0.4;
+}
+.footer a {
+    color: #000;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
